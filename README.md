@@ -27,6 +27,10 @@
   <a href="https://scikit-learn.org/stable/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"></a>
   <a href="https://www.tidyverse.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Tidyverse-1A162D?style=flat-square&logo=Tidyverse&logoColor=white"></a>
 </p>
+<p>
+  <a href="https://www.langchain.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=LangChain&logoColor=white"></a>
+  <a href="https://www.langchain.com/langgraph" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=LangGraph&logoColor=white"></a>
+</p>
 
 <h4 align="left">Beginner Level</h4>
 <p>
