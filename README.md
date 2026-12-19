@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Wooheon Hong</h1>
-<h3 align="center">Data Scientist @ Lotte Card
+<h3 align="center">Data Scientist @ Lotte Card </h3>
 
 - 💼 Data Scientist at **Lotte Card**, Recommendation Algorithm Team — building customer response & targeting models for marketing campaigns
 
